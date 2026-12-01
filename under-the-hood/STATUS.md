@@ -6,7 +6,6 @@ Active term: Fall 2026, MUS 603-01 (graduate).
 
 ## next
 
-- Final-portfolio landing page (HTML), including the presentation format and what the graduate implemented layer requires.
 - Upload the Canvas custom grading scheme from course-outline.md.
 - Class notes: one session plan per live week from week 9, written before the session.
 
