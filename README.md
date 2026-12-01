@@ -23,8 +23,7 @@ For copying into Canvas.
 - copyright cheat sheet (week 13): https://csuebmusic.github.io/entrepreneurship/copyright.html
 - week 14, Financial Sustainability & Funding (Nov 16): https://csuebmusic.github.io/entrepreneurship/week14.html
 - week 15, Impact, Leadership & Futures (Nov 30): https://csuebmusic.github.io/entrepreneurship/week15.html
-
-The final-portfolio page is not built yet.
+- final portfolio and presentation (Dec 7): https://csuebmusic.github.io/entrepreneurship/final-portfolio.html
 
 ## layout
 
